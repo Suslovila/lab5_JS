@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Vue Clicker – Задание 2</title>
+</head>
+<body>
+<div id="app">
+    <h2>Кликер</h2>
+    <p>Счёт: <strong>{{ count }}</strong></p>
+    <button @click="increment">Кликни меня!</button>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script>
+    const { createApp } = Vue;
+
+    createApp({
+        data() {
+            return {
+                count: 0
+            };
+        },
+        methods: {
+            increment() {
+                this.count += 1;
+            }
+        }
+    }).mount('#app');
+</script>
+</body>
+</html>
